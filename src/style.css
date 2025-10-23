@@ -1,5 +1,21 @@
 @import "bootstrap/dist/css/bootstrap.min.css";
 
-body{
-    background: white;
+.body{
+    background-color: grey;
+     
+}
+h1{
+    color: black;
+    text-align: center;
+}
+.press{
+    text-align: center;
+}
+button{
+    height: 100px;
+    width: 100px;
+    border-radius: 10%;
+    background-color: blanchedalmond;
+    text-align: center;
+    
 }
